@@ -1,0 +1,67 @@
+input[type="text"]
+{
+    background-color: brown;
+    color: white;
+    border: 5px solid rgb(41, 201, 35);
+    border-radius: 10px;
+}
+input[type="email"]
+{
+    background-color: rgb(41, 201, 35);
+    color: black;
+    border: 5px solid brown;
+    border-radius: 10px;
+}
+ul>li{
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: yellow;
+}
+ul > li:nth-child(2){
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+}
+h1+p{
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+    background-color: black;
+}
+a:hover{
+    background-color: pink;
+    color: black;
+    font-size: 30px;
+}
+.decorate::before{
+    content:"this is a new text";
+    color: red;
+    font-size: 20px;    
+    font-weight: bold;
+    background-color: yellow;
+}
+p::first-letter{
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+    background-color: black;
+}
+.container{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: 5px solid brown;
+}
+.header{
+    background-color: brown;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: 5px solid rgb(41, 201, 35);
+}
+div:not(.header){
+    height: 300px;
+    width: 300px;
+}
